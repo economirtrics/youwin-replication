@@ -1,0 +1,14 @@
+# Temporary scratch files and folders
+scratch/
+test_*.R
+check_*.R
+
+# Raw replication data (not redistributed; see data/raw/README.md)
+data/raw/*.dta
+
+# macOS
+.DS_Store
+.Rproj.user
+
+# R session files
+.Rhistory
